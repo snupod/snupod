@@ -15,6 +15,11 @@ Thanks for your interest in contributing!
 - Describe what changed and why
 - Make sure your changes don't break existing content
 
+## Commit style
+
+- Write short, imperative commit messages (e.g. `Add commit style guide`)
+- Reference issues when relevant (e.g. `Fix #12`)
+
 ## Questions?
 
 Open an issue - happy to help!
