@@ -65,6 +65,15 @@ const snupod = {
 
 </div>
 
+## 📈 Detailed metrics
+
+<div align="center">
+
+<!-- Generated automatically by the Metrics workflow (.github/workflows/metrics.yml) -->
+<img src="https://raw.githubusercontent.com/snupod/snupod/main/github-metrics.svg" alt="GitHub metrics" width="100%" />
+
+</div>
+
 ## 🐍 Contribution snake
 
 <div align="center">
