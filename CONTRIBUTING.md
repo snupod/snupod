@@ -20,6 +20,12 @@ Thanks for your interest in contributing!
 - Write short, imperative commit messages (e.g. `Add commit style guide`)
 - Reference issues when relevant (e.g. `Fix #12`)
 
+## Pull request checklist
+
+- [ ] Changes are focused on one thing
+- [ ] Commit messages follow the style above
+- [ ] Documentation updated if needed
+
 ## Questions?
 
 Open an issue - happy to help!
