@@ -38,6 +38,11 @@ Open an issue with:
 
 Be respectful and constructive in all interactions.
 
+## Review process
+
+Pull requests are reviewed when a maintainer is available. Small, focused
+changes are merged fastest.
+
 ## Questions?
 
 Open an issue - happy to help!
