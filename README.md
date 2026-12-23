@@ -57,41 +57,6 @@ const snupod = {
 
 </div>
 
-## 📈 Detailed metrics
-
-<div align="center">
-
-<!-- Generated automatically by the Metrics workflow (.github/workflows/metrics.yml) -->
-<img src="https://raw.githubusercontent.com/snupod/snupod/main/github-metrics.svg" alt="GitHub metrics" width="100%" />
-
-</div>
-
-## 🐍 Contribution snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/snupod/snupod/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/snupod/snupod/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/snupod/snupod/output/github-snake.svg" />
-</picture>
-
-</div>
-
-## 🌟 Featured projects
-
-<div align="center">
-
-<a href="https://github.com/snupod">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=snupod&repo=snupod&theme=tokyonight&hide_border=true" alt="Pinned repo" />
-</a>
-
-</div>
-
-<!-- Add more pinned repos like this:
-<a href="https://github.com/snupod/REPO-NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=snupod&repo=REPO-NAME&theme=tokyonight&hide_border=true" /></a>
--->
-
 ## 📫 Connect with me
 
 <div align="center">
