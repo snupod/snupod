@@ -26,6 +26,14 @@ Thanks for your interest in contributing!
 - [ ] Commit messages follow the style above
 - [ ] Documentation updated if needed
 
+## Reporting bugs
+
+Open an issue with:
+
+- A short description of the problem
+- Steps to reproduce it
+- What you expected to happen
+
 ## Questions?
 
 Open an issue - happy to help!
