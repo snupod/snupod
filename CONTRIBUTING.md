@@ -34,6 +34,10 @@ Open an issue with:
 - Steps to reproduce it
 - What you expected to happen
 
+## Code of conduct
+
+Be respectful and constructive in all interactions.
+
 ## Questions?
 
 Open an issue - happy to help!
